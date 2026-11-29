@@ -25,7 +25,7 @@ Full doctrine: https://github.com/kannanokannan/context-stack
 ## Why Sthala
 
 - **Cloud AI is expensive** — 3-year TCO cloud vs Sthala appliance: ~6× savings
-- **Compliance is tightening** — EU AI Act (Aug 2026), India DPDP Act (Stage 2: Nov 2026), MCA backup mandates
+- **Compliance is tightening** — EU AI Act (high-risk obligations from Dec 2027 after the Digital Omnibus), India DPDP Act (Consent Managers since Nov 2026, full obligations May 2027), MCA backup mandates
 - **LLMs are commodities** — the moat is the pipeline, not the model
 - **Refurb hardware works** — a ₹1.5L node serves 50–200 concurrent SMB users on 7B–34B models
 

@@ -23,7 +23,7 @@ All data stays on-premise. No network egress for AI processing.
 - Any outbound HTTP call for AI inference
 - Any cloud API (OpenAI, Anthropic, Google, Azure, etc.)
 
-**When to use:** Default for all recipes. GDPR Article 44 compliance.
+**When to use:** Default for all recipes. Supports GDPR Chapter V (international transfers): nothing leaves, so nothing is transferred. Not a compliance claim.
 Healthcare data. Government data. Competitive / confidential business data.
 
 ---
